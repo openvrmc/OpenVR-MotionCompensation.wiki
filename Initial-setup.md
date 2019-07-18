@@ -14,11 +14,11 @@ Work in progress - based on the original
 - leave chosen `Developer and designer tools` and under `Qt 5.13.0` select `MSVC 2017 64bit`
 - cd `~\OpenVR-MotionCompensation\client_overlay` and create `client_overlay.vcxproj.user` with content (with adjusted user and version path):
 
-    ```xml
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <QTDIR>C:\Users\kevin\projects\Qt\5.13.0\msvc2017_64</QTDIR>
   </PropertyGroup>
 </Project>
-    ```
+```
