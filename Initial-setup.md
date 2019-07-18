@@ -6,4 +6,9 @@ Work in progress - based on the original
 - add `~\projects\vcpkg` to `PATH`
 - clone the repo to `~\projects\OpenVR-MotionCompensation`
 - `cd ~\projects\OpenVR-MotionCompensation`
-- 
+- `vcpkg integrate install`
+- `vcpkg install boost:x64-windows`
+- go to https://www.qt.io/download
+- download
+- set location to `~\projects\Qt`
+- leave chosen `Developer and designer tools` and under `Qt 5.13.0` select `MSVC 2017 64bit`
