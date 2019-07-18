@@ -22,3 +22,4 @@ Work in progress - based on the original
   </PropertyGroup>
 </Project>
 ```
+- install openvr? from https://github.com/ValveSoftware/openvr/releases
