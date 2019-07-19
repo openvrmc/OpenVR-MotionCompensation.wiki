@@ -5,3 +5,7 @@
 
 Discussion:
 - about `IVRControllerComponent` https://github.com/matzman666/OpenVR-InputEmulator/issues/142#issuecomment-456947248
+
+Other finds:
+- https://github.com/r57zone/OpenVR-driver-for-DIY
+- https://github.com/terminal29/Simple-OpenVR-Driver-Tutorial/issues/4
