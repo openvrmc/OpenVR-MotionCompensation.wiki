@@ -9,3 +9,4 @@ Discussion:
 Other finds:
 - https://github.com/r57zone/OpenVR-driver-for-DIY
 - https://github.com/terminal29/Simple-OpenVR-Driver-Tutorial/issues/4
+- mapping from `IVRControllerComponent` to new api `IVRDriverInput` https://github.com/ValveSoftware/openvr/issues/724#issuecomment-358031278 and doc https://github.com/ValveSoftware/openvr/wiki/IVRDriverInput-Overview
