@@ -26,7 +26,7 @@ Download or clone the source from a git client of your choice
 ## Scan Qt Dependencies
 - open a command prompt got to <project_root>/client_overlay/bin/
 - run windeployqt.bat 
-- ensure there is a qtdata and qt dlls in <project_root>/client_overlay/bin/win64/
+- ensure there is a qtdata folder and qt dlls in <project_root>/client_overlay/bin/win64/
 
 ## Create installer
 - go to https://sourceforge.net/projects/nsis/files/NSIS%202/2.33/
