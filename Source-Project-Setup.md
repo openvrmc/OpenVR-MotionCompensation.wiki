@@ -1,10 +1,20 @@
 This project was setup with VS 2019 
+
 Download or clone the source from a git client of your choice
 
 ## Boost
+### Manually
 - Goto https://sourceforge.net/projects/boost/files/boost-binaries/1.63.0/
 - Download Boost 1.63 Binaries (boost_1_63_0-msvc-14.0-64.exe)
 - Install Boost into OpenVR-InputEmulator/third-party/boost_1_63_0
+### vcpkg
+- clone https://github.com/microsoft/vcpkg to ~\projects\vcpkg
+- cd ~\projects\vcpkg
+- .\bootstrap-vcpkg.bat
+- add ~\projects\vcpkg to PATH
+- cd ~\projects\OpenVR-MotionCompensation
+- vcpkg integrate install
+- vcpkg install boost:x64-windows
 
 ## Qt 
 - Goto https://download.qt.io/official_releases/qt/5.13/5.13.0/
