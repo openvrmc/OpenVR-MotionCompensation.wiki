@@ -1,7 +1,7 @@
 # How to test?
-Download the installer and run it.
-Please make sure that the OpenVR-InputEmulator is disabled or uninstalled!
-To disable it: Go to Steam VR Settings -> Enable advanced settings (bottom left). Then go to Startup / Shutdown -> Manage Add-ons -> disable 00vrinputemulator.
+Download the installer and run it.<br>
+Please make sure that the OpenVR-InputEmulator is disabled or uninstalled!<br>
+To disable it: Go to Steam VR Settings -> Enable advanced settings (bottom left). Then go to Startup / Shutdown -> Manage Add-ons -> disable 00vrinputemulator.<br>
 If you experience strange behavior, please disable all other add-ons that may interfere with the Motion Compensation. If you have found an add-on that does not work with the Motion Compensation, please report it under "Issues".
 
 # Know problems
