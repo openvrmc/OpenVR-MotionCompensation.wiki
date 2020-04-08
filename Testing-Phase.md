@@ -8,6 +8,7 @@ If you experience strange behavior, please disable all other add-ons that may in
 * New connected or disconnected devices may not show up in the UI.
 * * Work-Around: Reopen UI
 * Filter value is not saved
+* WMR and Pimax devices: blank screen after a few seconds
 
 # How to report a bug?
 Use the "Issues" page on this repository.
