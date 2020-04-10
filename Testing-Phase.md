@@ -11,8 +11,16 @@ If you experience strange behavior, please disable all other add-ons that may in
 * WMR and Pimax devices: blank screen after a few seconds
 
 # How to report a bug?
-Use the "Issues" page on this repository.
+Use the "Issues" page on this repository.<br>
 Please include your system info's, such as HMD manufacturer, type, your OS and also please upload the log files.
+
+# How to use the debug mode?
+The debug logger writes 10.000 data points. That's about 27 seconds.<br>
+To log data, simply click on "Start logging". If MC is not yet enabled, the button will change its text to "Standby...". Enable MC to start logging data. The button text changes to "Stop logging".<br><br>
+If you need to setup something and want to log a specific moment, enable MC and enable the logger when you are ready. The button text changes to "Stop logging".<br>
+To stop logging, klick on the same button again when it says "Stop logging", or just close SteamVR.<br>
+Location of the log is mentioned below.
+
 
 # Where are the logs?
 * Steam\SteamApps\common\SteamVR\drivers\00vrmotioncompensation\bin\win64\driver_motioncompensation.log
