@@ -16,8 +16,14 @@ The following list contains tested HMDs and Trackers along with the test-result
 
 ***
 
-* HMD: Vive Pro
+* HMD: HTC Vive Pro
 * Tracker: HTC Vive Controller
+* Result: Works
+
+***
+
+* HMD: HTC Vive Pro + Wireless
+* Tracker: HTC Tracker
 * Result: Works
 
 ***
