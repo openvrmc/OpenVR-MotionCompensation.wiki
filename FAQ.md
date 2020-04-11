@@ -8,3 +8,6 @@ Every device that uses SteamVR is supported. [Supported Devices](https://github.
 
 ### 3. Do I need to mount a tracker to my Simulator?
 Yes, as this is the only supported motion compensation mode.
+
+### 4. My view jumps around, even with a low filter value!
+Bass shakers and other continuous vibrations cause the internal IMU to drift. The software cannot compensate this drift. You need to dampen the tracker
