@@ -5,13 +5,15 @@ To disable it: Go to Steam VR Settings -> Enable advanced settings (bottom left)
 If you experience strange behavior, please disable all other add-ons that may interfere with the Motion Compensation. If you have found an add-on that does not work with the Motion Compensation, please report it under "Issues".
 
 # Know problems
-* New connected or disconnected devices may not show up in the UI
+* New connected or disconnected devices may not show up in the UI.
+* The "Identify" button does nothing
 
 # How to report a bug?
 Use the "Issues" page on this repository.<br>
 Please include your system info's, such as HMD manufacturer, type, your OS and also please upload the log files.
 
 # How to use the debug mode?
+_The logger is currently disabled by default because of thread-related issues._<br>
 The debug logger writes 10.000 data points. That's about 27 seconds.<br>
 To log data, simply click on "Start logging". If MC is not yet enabled, the button will change its text to "Standby...". Enable MC to start logging data. The button text changes to "Stop logging".<br><br>
 If you need to setup something and want to log a specific moment, enable MC and enable the logger when you are ready. The button text changes to "Stop logging".<br>
