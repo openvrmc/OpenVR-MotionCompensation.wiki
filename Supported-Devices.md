@@ -28,19 +28,19 @@ The following list contains tested HMDs and Trackers along with the test-result
 
 ***
 
-* HMD: Pimax 5k+
+* HMD: Pimax 8k
 * Tracker: HTC Vive Controller
-* Result: Blank screen
+* Result: Works
 
 ***
 
 * HMD: HP Reverb
 * Tracker: HTC Tracker
-* Result: Blank screen
+* Result: Not tested with 0.2.0
 
 ***
 
 * HMD: Oculus Rift S
 * Tracker: Oculus Touch Controller
-* Result: Blank screen
+* Result: Works
 
