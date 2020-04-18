@@ -9,8 +9,22 @@ If you experience strange behavior, please disable all other add-ons that may in
 * The "Identify" button does nothing
 
 # How to report a bug?
-Use the "Issues" page on this repository.<br>
-Please include your system info's, such as HMD manufacturer, type, your OS and also please upload the log files.
+Use the "Issues" page on this repository. Please use the following template:<br><br>
+Version: <br>
+HMD manufacturer: <br>
+HMD type: <br>
+Tracker manufacturer: <br>
+Tracker type: <br>
+OS: <br>
+Game: <br>
+**Steps to reproduce bug:**<br>
+<br>
+**Expected behavior:**<br>
+<br>
+**Actual behavior:**<br>
+<br>
+<br>
+Log files<br>
 
 # How to use the debug mode?
 _The logger is currently disabled by default because of thread-related issues._<br>
