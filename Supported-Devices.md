@@ -1,3 +1,6 @@
+Every devices that is recognized by SteamVR will work.<br>
+For best results, use a device with outside tracking!
+
 # List of tested devices
 
 The following list contains tested HMDs and Trackers along with the test-result
@@ -42,5 +45,5 @@ The following list contains tested HMDs and Trackers along with the test-result
 
 * HMD: Oculus Rift S
 * Tracker: Oculus Touch Controller
-* Result: Works
+* Result: Works, but jittery image
 
