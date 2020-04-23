@@ -5,8 +5,8 @@ To disable it: Go to Steam VR Settings -> Enable advanced settings (bottom left)
 If you experience strange behavior, please disable all other add-ons that may interfere with the Motion Compensation. If you have found an add-on that does not work with the Motion Compensation, please report it under "Issues".
 
 # Know problems
-* New connected or disconnected devices may not show up in the UI.
 * The "Identify" button does nothing
+* Status text does not refresh
 
 # How to report a bug?
 Use the "Issues" page on this repository. Please use the following template:<br><br>
