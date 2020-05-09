@@ -6,7 +6,6 @@ If you experience strange behavior, please disable all other add-ons that may in
 
 # Know problems
 * The "Identify" button does nothing
-* Status text does not refresh
 
 # How to report a bug?
 Use the "Issues" page on this repository. Please use the following template:<br><br>
