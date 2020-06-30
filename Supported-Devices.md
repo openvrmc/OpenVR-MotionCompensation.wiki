@@ -19,6 +19,12 @@ The following list contains tested HMDs and Trackers along with the test-result
 
 ***
 
+* HMD: Valve Index
+* Tracker: HTC Vive Tracker
+* Result: Works
+
+***
+
 * HMD: HTC Vive Pro
 * Tracker: HTC Vive Controller
 * Result: Works
