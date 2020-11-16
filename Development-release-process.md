@@ -18,7 +18,7 @@
 
 ## Creating a release
 
-1. Use `semver` to govern release numbering, information and rules here https://semver.org/.  This important it is a fundamental to communication to a bigger community about stability, changes, etc
+1. Use `semver` to govern release numbering, information and rules here https://semver.org/.  This is important as it is a fundamental to communication to a bigger community about stability, changes, etc
 1. Always summarize (bullet points) changes in the release page for history
 1. Release notes should contain issue links to the PRs that are included
 1. Once PRs are merged, click `Draft a new release` on https://github.com/openvrmc/OpenVR-MotionCompensation/releases
