@@ -14,7 +14,7 @@
 1. Create a PR from our `user-repo/branch -> openvrmc/OpenVR-MotionCompensation/master`.  
 1. The PR should contain bullet points regarding changes made.  These bullet points will likely be suitable as _some_ or _all_ of the release notes when a release is created.
 1. A release can consist of one or more PRs
-1. Merge PRs quickly if possible to prevent problems for other users (causing them to rebase).  Rebasing is an unavoidable part of mutual development, but smaller, more frequent PRs/changes merged are generally preferable to large ones
+1. Merge PRs quickly if possible to prevent problems for other developers (causing them to rebase).  Rebasing is an unavoidable part of mutual development, but smaller, more frequent PRs/changes merged are generally preferable to large ones
 
 ## Creating a release
 
